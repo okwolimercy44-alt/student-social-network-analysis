@@ -1,0 +1,16 @@
+# Jupyter autosave folder
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+
+# Private settings (never upload)
+.env
+
+# Generated network graph pages
+*.html
+
+# Windows and Mac system files
+Thumbs.db
+desktop.ini
+.DS_Store
